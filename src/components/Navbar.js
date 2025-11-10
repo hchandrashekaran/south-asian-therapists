@@ -20,7 +20,7 @@ const Navbar = () => {
                  SOUTH ASIAN Therapists.org
                 </Typography>
                 <Box>
-                    <Button component={Link} to='/find-a-therapist' sx={{color:'#ff8000ff', textTransform:'none', fontWeight: 'bold'}}>
+                    <Button component={Link} to='/find-a-therapist' sx={{color:'#ff8000ff', textTransform:'none', fontWeight: 'bold', font:'sweet sans'}}>
                         Find a therapist
                     </Button>
                     <Button component={Link} to='/join-as-therapist' sx={{color:'#ff8000ff',textTransform:'none', fontWeight: 'bold'}}>

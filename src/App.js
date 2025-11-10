@@ -7,6 +7,8 @@ import Home from './components/Home';
 import FindTherapist from './components/FindTherapist';
 import JoinAsTherapist from './components/JoinAsTherapist.js';
 import Login from './components/Login.js';
+import FAQ from './components/FAQ.js';
+import Workbooks from './components/Workbooks.js';
 
 function App() {
   return (
@@ -17,6 +19,8 @@ function App() {
         <Route path='/find-a-therapist' element={<FindTherapist/>}/>
         <Route path='/join-as-therapist' element={<JoinAsTherapist/>}/>
         <Route path='/login' element={<Login/>}/>
+        <Route path='/faq' element={<FAQ/>}/>
+        <Route path='/workbooks' element={<Workbooks/>}/>
       </Routes>
     </Router>
    
